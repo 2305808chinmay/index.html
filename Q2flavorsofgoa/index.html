@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavors of Goa</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        header nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        header nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #ff5733;
+            color: white;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+        }
+
+        .hero .btn {
+            background-color: white;
+            color: #ff5733;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .hero .btn:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Menu Section */
+        .menu, .contact {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .menu h2, .contact h2 {
+            font-size: 2em;
+            color: #333;
+        }
+
+        .menu ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu ul li {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        .contact p {
+            font-size: 1.2em;
+        }
+
+        .contact a {
+            color: #ff5733;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Simple Navigation Bar */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+            background-color: #333;
+        }
+
+        nav a:hover {
+            background-color: #ff5733;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Flavors of Goa</h1>
+        <nav>
+            <a href="javascript:void(0);" onclick="showContent('home')">Home</a>
+            <a href="javascript:void(0);" onclick="showContent('menu')">Menu</a>
+            <a href="javascript:void(0);" onclick="showContent('contact')">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Content -->
+    <div id="home" class="content active">
+        <section class="hero">
+            <h1>Welcome to Flavors of Hoa</h1>
+            <p>Experience the best culinary creations by Chef Arjun.</p>
+            <a href="javascript:void(0);" class="btn" onclick="showContent('menu')">Explore Our Menu</a>
+        </section>
+    </div>
+
+    <!-- Menu Content -->
+    <div id="menu" class="content">
+        <section class="menu">
+            <h2>Our Menu</h2>
+            <ul>
+                <li>Spicy Tofu Stir-Fry</li>
+                <li>Grilled Chicken Salad</li>
+                <li>Flavors of Hoa Special Noodles</li>
+                <li>Vegetable Spring Rolls</li>
+                <li>Chef's Signature Desserts</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Contact Content -->
+    <div id="contact" class="content">
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <p>Have any questions or want to book a reservation? Reach out to us!</p>
+            <p>Email: <a href="mailto:info@flavorsofhoa.com">info@flavorsofhoa.com</a></p>
+            <p>Phone: +123 456 7890</p>
+            <p>Address: 123 Flavor Street, Hoa City, 12345</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Flavors of Hoa. All rights reserved.</p>
+    </footer>
+
+    <!-- Script to Toggle Pages -->
+    <script>
+        function showContent(contentId) {
+            // Hide all content sections
+            var contents = document.querySelectorAll('.content');
+            contents.forEach(function(content) {
+                content.classList.remove('active');
+            });
+
+            // Show the selected content
+            document.getElementById(contentId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
